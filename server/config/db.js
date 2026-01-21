@@ -5,7 +5,7 @@ dotenv.config();
 
 const connectDB = async () => {
   try {
-    const mongoURI = process.env.MONGO_URI || 'mongodb+srv://erick_ballas:erickballas1230@cluster0.k96cg.mongodb.net/FTM_DB';
+    const mongoURI = process.env.MONGO_URI;
     
     await mongoose.connect(mongoURI, {
       useNewUrlParser: true,
