@@ -131,8 +131,6 @@ function App() {
         {/* Redirect root and any unknown routes to login-register */}
         <Route path="/" element={<Navigate to="/login-register" replace />} />
         <Route path="*" element={<Navigate to="/login-register" replace />} />
-          } 
-        />
         <Route 
           path="/game-error" 
           element={
